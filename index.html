@@ -11,5 +11,28 @@
   </head>
   <body>
     <div id="root"></div>
+    <dialog id="moved" aria-labelledby="moved-title">
+      <h2 id="moved-title">המתכנן עבר לכתובת חדשה</h2>
+      <p>מעכשיו השיפורים יגיעו רק לשם:<br /><a href="https://event-planner-il.github.io/" dir="ltr">event-planner-il.github.io</a></p>
+      <p><b>פרויקטים ששמרתם כאן לא עוברים לבד.</b> כך מעבירים כל אחד:</p>
+      <ol>
+        <li>לחצו "להמשיך כאן" ופתחו את הפרויקט.</li>
+        <li>לחצו על כפתור הייצוא ובחרו "חבילת פרויקט".</li>
+        <li>בכתובת החדשה, תחת "ייבוא", בחרו את הקובץ שירד.</li>
+      </ol>
+      <p>בדקו שהפרויקט נפתח שם לפני שאתם מוחקים אותו כאן.</p>
+      <form method="dialog"><a class="go" href="https://event-planner-il.github.io/">לכתובת החדשה</a><button>להמשיך כאן</button></form>
+    </dialog>
+    <style>
+      #moved { max-width: min(440px, calc(100vw - 24px)); box-sizing: border-box; border: 0; border-radius: 12px; padding: 20px; font: 16px/1.5 Heebo, Arial, sans-serif; color: #17262e; }
+      #moved::backdrop { background: rgba(10, 25, 32, .55); }
+      #moved h2 { margin: 0 0 8px; font-size: 20px; }
+      #moved p { margin: 8px 0; }
+      #moved ol { margin: 8px 0; padding-inline-start: 22px; }
+      #moved form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      #moved .go, #moved button { flex: 1 1 150px; min-height: 44px; box-sizing: border-box; padding: 9px 14px; border-radius: 8px; border: 1px solid #16303b; background: #fff; color: #16303b; font: inherit; text-align: center; text-decoration: none; cursor: pointer; }
+      #moved .go { background: #16303b; color: #fff; }
+    </style>
+    <script>document.getElementById('moved').showModal();</script>
   </body>
 </html>
